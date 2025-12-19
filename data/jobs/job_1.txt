@@ -1,0 +1,32 @@
+Junior Data Analyst
+
+Company: UrbanInsights
+Location: Amsterdam
+
+We are looking for a Junior Data Analyst to support our analytics team in working with urban and mobility-related datasets.
+
+Responsibilities:
+
+Analyze structured datasets using Python
+
+Write SQL queries to extract data from databases
+
+Create reports and dashboards
+
+Support senior analysts with data preparation
+
+Requirements:
+
+Degree in Data Science, Computer Science, or similar
+
+Python and SQL experience
+
+Familiarity with pandas and NumPy
+
+Basic statistics knowledge
+
+Nice to have:
+
+Experience with public datasets
+
+Interest in urban analytics

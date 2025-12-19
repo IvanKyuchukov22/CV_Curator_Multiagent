@@ -1,0 +1,41 @@
+Job Title: Junior Data Analyst
+
+We are looking for a motivated Junior Data Analyst to join our analytics team. The ideal candidate is passionate about working with data, extracting insights, and supporting business decision-making.
+
+Responsibilities:
+
+Collect, clean, and analyze structured datasets
+
+Create dashboards and reports to communicate insights
+
+Support senior analysts with ad-hoc data requests
+
+Work with cross-functional teams to understand data needs
+
+Document data processes and methodologies
+
+Required Qualifications:
+
+Bachelor’s degree in Data Science, Computer Science, Statistics, or a related field
+
+Strong proficiency in Python
+
+Experience with SQL and relational databases
+
+Familiarity with data analysis libraries such as pandas and NumPy
+
+Basic understanding of statistics and data visualization
+
+Preferred Qualifications:
+
+Experience with data visualization tools (Tableau, Power BI, or similar)
+
+Familiarity with machine learning concepts
+
+Experience working with large datasets
+
+Knowledge of Git or version control systems
+
+Keywords:
+
+Python, SQL, Data Analysis, Pandas, NumPy, Data Visualization, Statistics, Dashboards, Relational Databases

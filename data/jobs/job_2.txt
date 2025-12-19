@@ -1,0 +1,32 @@
+Junior Backend Software Engineer
+
+Company: CloudCore Systems
+Location: Remote (EU)
+
+We are seeking a Junior Backend Engineer to help develop and maintain scalable backend services.
+
+Responsibilities:
+
+Develop REST APIs using Java or Python
+
+Work with relational databases
+
+Collaborate with frontend developers
+
+Write clean, maintainable code
+
+Requirements:
+
+Degree in Computer Science or related field
+
+Experience with Java or Python
+
+Knowledge of SQL databases
+
+Understanding of software engineering principles
+
+Preferred:
+
+Experience with Spring Boot or similar frameworks
+
+Familiarity with Docker

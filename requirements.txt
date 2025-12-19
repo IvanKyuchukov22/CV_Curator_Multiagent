@@ -1,0 +1,7 @@
+crewai
+ollama
+pydantic
+scikit-learn
+rich
+python-dotenv
+litellm

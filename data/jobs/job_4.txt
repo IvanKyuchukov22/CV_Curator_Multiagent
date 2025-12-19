@@ -1,0 +1,32 @@
+Junior Machine Learning Engineer
+
+Company: VisionAI Labs
+Location: Amsterdam
+
+VisionAI Labs develops AI-powered solutions for various industries. We are looking for a Junior ML Engineer to support our research and development team.
+
+Responsibilities:
+
+Implement machine learning models
+
+Work with Python and ML libraries
+
+Analyze model performance
+
+Assist with experimentation and prototyping
+
+Requirements:
+
+Degree in Computer Science, AI, or related field
+
+Python experience
+
+Familiarity with machine learning concepts
+
+Experience with scikit-learn or similar tools
+
+Preferred:
+
+Coursework or projects in machine learning
+
+Interest in applied AI research

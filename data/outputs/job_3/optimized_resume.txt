@@ -1,0 +1,70 @@
+Alex Johnson
+Amsterdam, NL
+alex.johnson@email.com
+LinkedIn: linkedin.com/in/alexjohnson
+GitHub: github.com/alexjohnson
+
+IT Support / Systems Assistant with a Technical background in Computer Science and broad experience across software development, data analysis, systems engineering, and research-oriented projects. Comfortable working with multiple programming languages, tools, and problem domains. Interested in applying technical skills to real-world problems in the IT support field.
+
+Education
+Bachelor of Science in Computer Science
+University of Amsterdam
+2020 – 2024
+Relevant coursework:
+Data Structures & Algorithms
+Databases and Information Systems
+Machine Learning
+Software Engineering
+Operating Systems
+Computer Networks
+Human-Computer Interaction
+Distributed Systems
+
+Technical Skills
+Programming Languages
+Python, Java, C++, JavaScript, SQL
+Basic experience with Bash and R
+Frameworks & Libraries
+pandas, NumPy, scikit-learn
+Flask, Spring Boot
+React (basic), Node.js
+Databases
+PostgreSQL, MySQL
+MongoDB (basic)
+Tools & Platforms
+Git, GitHub, Docker
+Linux, Windows
+VS Code, IntelliJ IDEA
+Other
+REST APIs
+Basic data visualization
+Unit testing
+Agile / Scrum methodologies
+
+Professional Experience
+IT Support Assistant (Part-Time)
+Campus IT Services
+2021 – 2022
+Provided first-line technical support to students and staff
+Troubleshot software and hardware issues
+Assisted with system setup and maintenance
+Documented recurring technical problems
+
+Research & Academic Activities
+Participated in a small research seminar on applied machine learning
+Read and summarized academic papers
+Presented findings to peers
+
+Soft Skills
+Analytical thinking
+Problem solving
+Communication
+Team collaboration
+Time management
+
+Interests
+Technology and innovation
+Data-driven decision making
+Software architecture
+Applied AI
+Sustainability and smart cities

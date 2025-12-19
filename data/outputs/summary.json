@@ -1,0 +1,71 @@
+[
+  {
+    "job": "job_1",
+    "match_score": 75.0,
+    "keywords_added": [
+      "UrbanInsights",
+      "Amsterdam",
+      "urban analytics"
+    ]
+  },
+  {
+    "job": "job_2",
+    "match_score": 85.0,
+    "keywords_added": [
+      "Junior Backend Engineer",
+      "CloudCore Systems",
+      "Remote (EU)",
+      "Spring Boot"
+    ]
+  },
+  {
+    "job": "job_3",
+    "match_score": 75.0,
+    "keywords_added": [
+      "IT Support",
+      "Systems Assistant",
+      "Windows",
+      "Linux"
+    ]
+  },
+  {
+    "job": "job_4",
+    "match_score": 85.0,
+    "keywords_added": [
+      "Junior Machine Learning Engineer",
+      "VisionAI Labs",
+      "Amsterdam",
+      "AI-powered solutions",
+      "Python",
+      "ML libraries",
+      "machine learning models",
+      "scikit-learn"
+    ]
+  },
+  {
+    "job": "job_5",
+    "match_score": 75.0,
+    "keywords_added": [
+      "Degree in Computer Science",
+      "Strong analytical skills",
+      "Good communication abilities",
+      "Comfortable working with data and technical concepts",
+      "client projects",
+      "technology-driven transformation",
+      "data analysis",
+      "technical analysis",
+      "reports",
+      "presentations",
+      "stakeholders"
+    ]
+  },
+  {
+    "job": "sample_job",
+    "match_score": 85.0,
+    "keywords_added": [
+      "Data Visualization",
+      "Tableau",
+      "Power BI"
+    ]
+  }
+]

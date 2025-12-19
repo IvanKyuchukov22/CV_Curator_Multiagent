@@ -1,0 +1,52 @@
+Alex Johnson
+Amsterdam, NL
+alex.johnson@email.com
+LinkedIn: linkedin.com/in/alexjohnson
+GitHub: github.com/alexjohnson
+
+Computer Science graduate with a focus on data analysis and statistics. Proficient in Python, SQL, Pandas, NumPy, and Data Visualization (Tableau or Power BI). Experience working with large datasets and familiarity with machine learning concepts. Comfortable using Git or version control systems.
+
+Education
+Bachelor of Science in Computer Science
+University of Amsterdam
+2020 – 2024
+Relevant coursework:
+Data Structures & Algorithms
+Databases and Information Systems
+Machine Learning (focus on statistics)
+Software Engineering
+Operating Systems
+Computer Networks
+Human-Computer Interaction
+Distributed Systems
+
+Technical Skills
+Programming Languages: Python, SQL
+Frameworks & Libraries: Pandas, NumPy
+Databases: Relational Databases (PostgreSQL, MySQL)
+Tools & Platforms: Git, GitHub, Docker, Linux
+Other: Unit testing
+
+Professional Experience
+Junior Data Analyst Intern
+Company Name – Amsterdam
+2023 – Present
+Collect, clean, and analyze structured datasets
+Create dashboards and reports to communicate insights
+Support senior analysts with ad-hoc data requests
+Work with cross-functional teams to understand data needs
+Document data processes and methodologies
+
+Student Assistant – Computer Science Department
+University of Amsterdam
+2022 – 2023
+Assisted students during lab sessions (Python, SQL)
+Graded assignments and provided feedback
+Helped maintain course documentation
+
+Projects
+Data Analysis Project – Urban Mobility Patterns
+Analyzed public transport datasets using Python
+Cleaned and processed large CSV files
+Performed exploratory data analysis
+Presented findings in written reports

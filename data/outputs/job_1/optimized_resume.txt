@@ -1,0 +1,47 @@
+Alex Johnson
+Amsterdam, NL
+alex.johnson@email.com
+LinkedIn: linkedin.com/in/alexjohnson
+GitHub: github.com/alexjohnson
+
+Computer Science graduate with a focus on data analysis and urban analytics. Broad technical experience across software development, research-oriented projects, and familiarity with multiple programming languages, tools, and problem domains.
+
+Education
+Bachelor of Science in Computer Science
+University of Amsterdam
+2020 – 2024
+Relevant coursework:
+Data Structures & Algorithms
+Databases and Information Systems
+Machine Learning
+Software Engineering
+Operating Systems
+Computer Networks
+Human-Computer Interaction
+Distributed Systems
+
+Technical Skills
+Programming Languages: Python, SQL, Basic experience with Bash and R
+Frameworks & Libraries: pandas, NumPy, scikit-learn
+Databases: PostgreSQL, MySQL (basic)
+Tools & Platforms: Git, GitHub, Docker, Linux, Windows, VS Code, IntelliJ IDEA
+Other: REST APIs, Basic data visualization, Unit testing, Agile / Scrum methodologies
+
+Professional Experience
+Junior Data Analyst – UrbanInsights
+Amsterdam
+2023 – Present
+Analyze structured datasets using Python
+Write SQL queries to extract data from databases
+Create reports and dashboards
+Support senior analysts with data preparation
+
+Skills:
+Degree in Data Science, Computer Science, or similar
+Python and SQL experience
+Familiarity with pandas and NumPy
+Basic statistics knowledge
+
+Resume Diff:
+- Removed unrelated professional experiences
+- Added focus on data analysis and urban analytics

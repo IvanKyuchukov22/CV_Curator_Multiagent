@@ -1,0 +1,48 @@
+Alex Johnson
+Email: alex.johnson@email.com
+
+Location: Amsterdam, NL
+
+Education
+
+Bachelor of Science in Computer Science
+University of Amsterdam
+2021 – 2024
+
+Experience
+
+Student Assistant
+University of Amsterdam
+2022 – 2023
+
+Assisted professors with course materials
+
+Helped students during lab sessions
+
+Graded assignments and exams
+
+Intern
+Tech Solutions BV
+Summer 2023
+
+Supported software development tasks
+
+Participated in team meetings
+
+Wrote basic scripts for internal tools
+
+Skills
+
+Programming: Python, Java
+
+Tools: Git, Microsoft Excel
+
+Soft Skills: Communication, Teamwork, Problem Solving
+
+Projects
+
+University Coursework Projects
+
+Developed small applications as part of coursework
+
+Worked on group projects using agile methodologies

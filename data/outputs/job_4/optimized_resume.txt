@@ -1,0 +1,41 @@
+Alex Johnson
+Amsterdam, NL
+alex.johnson@email.com
+LinkedIn: linkedin.com/in/alexjohnson
+GitHub: github.com/alexjohnson
+
+Computer Science graduate with a focus on machine learning and AI. Degree in Computer Science from the University of Amsterdam (2020-2024).
+
+Relevant coursework:
+Data Structures & Algorithms
+Databases and Information Systems
+Machine Learning
+Software Engineering
+Operating Systems
+Computer Networks
+Human-Computer Interaction
+Distributed Systems
+
+Technical Skills
+Programming Languages: Python, Java, C++, JavaScript, SQL (Basic experience with Bash and R)
+Frameworks & Libraries: pandas, NumPy, scikit-learn, Flask, Spring Boot, React (basic), Node.js
+Databases: PostgreSQL, MySQL (Basic MongoDB)
+Tools & Platforms: Git, GitHub, Docker, Linux, Windows, VS Code, IntelliJ IDEA
+Other: REST APIs, Basic data visualization, Unit testing, Agile / Scrum methodologies
+
+Professional Experience
+Junior Machine Learning Engineer – VisionAI Labs
+Amsterdam
+- Implement machine learning models
+- Work with Python and ML libraries
+- Analyze model performance
+- Assist with experimentation and prototyping
+
+Education
+Bachelor of Science in Computer Science
+University of Amsterdam
+2020 – 2024
+
+Resume Diff:
+- Replaced 'Software Development Intern', 'Student Assistant – Computer Science Department', 'Part-Time IT Support Assistant' with 'Junior Machine Learning Engineer – VisionAI Labs'
+- Removed unrelated projects: Data Analysis Project – Urban Mobility Patterns, Web Application Project – Event Management System, Research & Academic Activities

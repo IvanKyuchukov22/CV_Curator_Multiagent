@@ -1,0 +1,181 @@
+Alex Johnson
+Amsterdam, NL
+alex.johnson@email.com
+
+LinkedIn: linkedin.com/in/alexjohnson
+GitHub: github.com/alexjohnson
+
+Profile
+
+Computer Science graduate with broad technical experience across software development, data analysis, systems engineering, and research-oriented projects. Comfortable working with multiple programming languages, tools, and problem domains. Interested in applying technical skills to real-world problems across different industries.
+
+Education
+
+Bachelor of Science in Computer Science
+University of Amsterdam
+2020 – 2024
+
+Relevant coursework:
+
+Data Structures & Algorithms
+
+Databases and Information Systems
+
+Machine Learning
+
+Software Engineering
+
+Operating Systems
+
+Computer Networks
+
+Human-Computer Interaction
+
+Distributed Systems
+
+Technical Skills
+
+Programming Languages
+
+Python, Java, C++, JavaScript, SQL
+
+Basic experience with Bash and R
+
+Frameworks & Libraries
+
+pandas, NumPy, scikit-learn
+
+Flask, Spring Boot
+
+React (basic), Node.js
+
+Databases
+
+PostgreSQL, MySQL
+
+MongoDB (basic)
+
+Tools & Platforms
+
+Git, GitHub, Docker
+
+Linux, Windows
+
+VS Code, IntelliJ IDEA
+
+Other
+
+REST APIs
+
+Basic data visualization
+
+Unit testing
+
+Agile / Scrum methodologies
+
+Professional Experience
+Software Development Intern
+
+TechNova Solutions – Amsterdam
+Summer 2023
+
+Assisted in developing backend services for internal applications
+
+Wrote Python and Java code to support existing systems
+
+Participated in sprint planning and code reviews
+
+Helped debug and maintain legacy codebases
+
+Student Assistant – Computer Science Department
+
+University of Amsterdam
+2022 – 2023
+
+Supported teaching staff in programming courses
+
+Assisted students during lab sessions (Python, Java)
+
+Graded assignments and provided feedback
+
+Helped maintain course documentation
+
+Part-Time IT Support Assistant
+
+Campus IT Services
+2021 – 2022
+
+Provided technical support to students and staff
+
+Troubleshot software and hardware issues
+
+Assisted with system setup and maintenance
+
+Documented recurring technical problems
+
+Projects
+Data Analysis Project – Urban Mobility Patterns
+
+Analyzed public transport datasets using Python
+
+Cleaned and processed large CSV files
+
+Performed exploratory data analysis
+
+Presented findings in written reports
+
+Web Application Project – Event Management System
+
+Built a full-stack web application using Flask and PostgreSQL
+
+Implemented user authentication and CRUD functionality
+
+Collaborated in a small team using Git
+
+Machine Learning Coursework Project
+
+Implemented basic classification models using scikit-learn
+
+Evaluated model performance using standard metrics
+
+Wrote a technical report explaining methods and results
+
+Systems Programming Assignment
+
+Developed multithreaded applications in C++
+
+Worked with memory management and synchronization
+
+Gained experience debugging low-level issues
+
+Research & Academic Activities
+
+Participated in a small research seminar on applied machine learning
+
+Read and summarized academic papers
+
+Presented findings to peers
+
+Soft Skills
+
+Analytical thinking
+
+Problem solving
+
+Communication
+
+Team collaboration
+
+Time management
+
+Interests
+
+Technology and innovation
+
+Data-driven decision making
+
+Software architecture
+
+Applied AI
+
+Sustainability and smart cities

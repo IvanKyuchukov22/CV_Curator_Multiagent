@@ -1,0 +1,57 @@
+Alex Johnson
+Amsterdam, NL
+alex.johnson@email.com
+LinkedIn: linkedin.com/in/alexjohnson
+GitHub: github.com/alexjohnson
+
+Computer Science graduate with broad technical experience across software development and data analysis. Comfortable working with multiple programming languages, including Java and Python, and SQL databases. Interested in applying technical skills to real-world problems as a Junior Backend Engineer across different industries.
+
+Education
+Bachelor of Science in Computer Science
+University of Amsterdam
+2020 – 2024
+Relevant coursework:
+Data Structures & Algorithms
+Databases and Information Systems
+Machine Learning
+Software Engineering
+Operating Systems
+Computer Networks
+Human-Computer Interaction
+Distributed Systems
+
+Technical Skills
+Programming Languages
+Python, Java, SQL
+Basic experience with Spring Boot and Docker
+Frameworks & Libraries
+pandas, NumPy, scikit-learn
+
+Professional Experience
+Software Development Intern
+TechNova Solutions – Amsterdam
+Summer 2023
+Assisted in developing REST APIs using Java or Python
+Participated in sprint planning and code reviews
+Helped debug and maintain legacy codebases
+
+Student Assistant – Computer Science Department
+University of Amsterdam
+2022 – 2023
+Supported teaching staff in programming courses
+Assisted students during lab sessions (Python, Java)
+Graded assignments and provided feedback
+Helped maintain course documentation
+
+Projects
+Data Analysis Project – CloudCore Systems
+Analyzed public transport datasets using Python
+Cleaned and processed large CSV files
+Performed exploratory data analysis
+Presented findings in written reports
+
+Responsibilities:
+Develop REST APIs using Java or Python
+Work with relational databases
+Collaborate with frontend developers
+Write clean, maintainable code

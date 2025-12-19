@@ -1,0 +1,44 @@
+Alex Johnson
+Amsterdam, NL
+alex.johnson@email.com
+LinkedIn: linkedin.com/in/alexjohnson
+GitHub: github.com/alexjohnson
+
+Computer Science graduate with a Degree in Computer Science and strong analytical skills, comfortable working with data and technical concepts. Good communication abilities. Interested in applying technical skills to real-world problems across different industries, particularly client projects focused on technology-driven transformation.
+
+Education
+Bachelor of Science in Computer Science
+University of Amsterdam
+2020 – 2024
+Relevant coursework:
+Data Structures & Algorithms
+Databases and Information Systems
+Machine Learning
+Software Engineering
+Operating Systems
+Computer Networks
+Human-Computer Interaction
+Distributed Systems
+
+Technical Skills
+Programming Languages: Python, Java, C++, JavaScript, SQL
+Basic experience with Bash and R
+Frameworks & Libraries: pandas, NumPy, scikit-learn, Flask, Spring Boot, React (basic), Node.js
+Databases: PostgreSQL, MySQL (basic) MongoDB (basic)
+Tools & Platforms: Git, GitHub, Docker, Linux, Windows, VS Code, IntelliJ IDEA
+Other: REST APIs, Basic data visualization, Unit testing, Agile / Scrum methodologies
+
+Professional Experience
+Junior Technology Consultant – StratEdge Consulting – Amsterdam
+(Position applied for)
+
+Responsibilities:
+- Analyze client data and systems
+- Support consultants with technical analysis
+- Prepare reports and presentations
+- Communicate findings to stakeholders
+
+
+Resume Diff:
+- Added: Junior Technology Consultant – StratEdge Consulting – Amsterdam (Position applied for)
+- Removed: Software Development Intern, Student Assistant – Computer Science Department, Part-Time IT Support Assistant, Research & Academic Activities, Interests
