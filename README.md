@@ -1,93 +1,165 @@
-# DAI6_Multiagent
+# Multi-Agent Career Optimization Platform
 
+A CrewAI-based multi-agent system for intelligent job application optimization.
 
+**Academic Project**: DAI 6 (Multi-Agent AI Systems)
 
-## Getting started
+## Features
 
-To make it easy for you to get started with GitLab, here's a list of recommended next steps.
+- Optimized resume tailored to job postings
+- Personalized cover letters
+- Interview preparation with questions and talking points
+- Skill gap analysis with 3-6 month learning roadmap
+- Explainability reports (why each change was made)
+- Keyword coverage analysis (before/after comparison)
+- Job ranking and comparison
 
-Already a pro? Just edit this README.md and make it your own. Want to make it easy? [Use the template at the bottom](#editing-this-readme)!
+## Quick Start
 
-## Add your files
+### Installation
+```bash
+# Create virtual environment
+python -m venv .venv
+source .venv/bin/activate  # Windows: .venv\Scripts\activate
 
-* [Create](https://docs.gitlab.com/ee/user/project/repository/web_editor.html#create-a-file) or [upload](https://docs.gitlab.com/ee/user/project/repository/web_editor.html#upload-a-file) files
-* [Add files using the command line](https://docs.gitlab.com/topics/git/add_files/#add-files-to-a-git-repository) or push an existing Git repository with the following command:
-
+# Install dependencies
+pip install crewai pydantic scikit-learn rich pytest pytest-cov
 ```
-cd existing_repo
-git remote add origin https://gitlab.com/dai6projects/dai6_multiagent.git
-git branch -M main
-git push -uf origin main
+
+### Configure LLM
+
+**OpenAI (Default):**
+```bash
+export OPENAI_API_KEY="sk-your-key-here"
 ```
 
-## Integrate with your tools
+**Ollama (Local):**
 
-* [Set up project integrations](https://gitlab.com/dai6projects/dai6_multiagent/-/settings/integrations)
+Edit `llm/openai_llm.py`:
+```python
+def get_openai_llm(model: str = "ollama/mistral", temperature: float = 0.2):
+    return LLM(model=model, temperature=temperature, base_url="http://localhost:11434")
+```
 
-## Collaborate with your team
+**Other Providers:**
+- Anthropic: `model="anthropic/claude-3-5-sonnet-20241022"`, set `ANTHROPIC_API_KEY`
+- Google: `model="gemini/gemini-pro"`, set `GEMINI_API_KEY`
+- Azure: `model="azure/gpt-4"`, set `AZURE_API_KEY`
 
-* [Invite team members and collaborators](https://docs.gitlab.com/ee/user/project/members/)
-* [Create a new merge request](https://docs.gitlab.com/ee/user/project/merge_requests/creating_merge_requests.html)
-* [Automatically close issues from merge requests](https://docs.gitlab.com/ee/user/project/issues/managing_issues.html#closing-issues-automatically)
-* [Enable merge request approvals](https://docs.gitlab.com/ee/user/project/merge_requests/approvals/)
-* [Set auto-merge](https://docs.gitlab.com/user/project/merge_requests/auto_merge/)
+### Run
+```bash
+# Single job
+python main.py
 
-## Test and Deploy
+# Batch mode (multiple jobs)
+python batch_run.py
 
-Use the built-in continuous integration in GitLab.
+# Job comparison (ranking)
+python job_comparison.py
+```
 
-* [Get started with GitLab CI/CD](https://docs.gitlab.com/ee/ci/quick_start/)
-* [Analyze your code for known vulnerabilities with Static Application Security Testing (SAST)](https://docs.gitlab.com/ee/user/application_security/sast/)
-* [Deploy to Kubernetes, Amazon EC2, or Amazon ECS using Auto Deploy](https://docs.gitlab.com/ee/topics/autodevops/requirements.html)
-* [Use pull-based deployments for improved Kubernetes management](https://docs.gitlab.com/ee/user/clusters/agent/)
-* [Set up protected environments](https://docs.gitlab.com/ee/ci/environments/protected_environments.html)
+## Architecture
+```
+Job Posting + Resume
+        ↓
+Job Analysis Agent → Extract requirements
+        ↓
+Resume Optimizer → Rewrite resume
+        ↓
+    ┌───┴───┬───────┬─────────┐
+    ↓       ↓       ↓         ↓
+ Cover   Interview  Skill  Evaluation
+ Letter   Prep      Gap    Tools
+        ↓
+9 Output Files per Job
+```
 
-***
+### Agents
 
-# Editing this README
+| Agent | Purpose | Output |
+|-------|---------|--------|
+| Job Analysis | Extract requirements, skills, keywords | JobRequirements |
+| Resume Optimizer | Rewrite resume for job alignment | OptimizedResume + score |
+| Cover Letter | Generate personalized letter | CoverLetter |
+| Interview Prep | Create questions + talking points | InterviewPreparation |
+| Skill Gap | Identify missing skills + roadmap | SkillGapAnalysis |
 
-When you're ready to make this README your own, just edit this file and use the handy template below (or feel free to structure it however you want - this is just a starting point!). Thanks to [makeareadme.com](https://www.makeareadme.com/) for this template.
+## Output Files
 
-## Suggestions for a good README
+Text files in `data/outputs/`:
+- `optimized_resume.txt`
+- `cover_letter.txt`
+- `interview_prep.txt`
 
-Every project is different, so consider which of these sections apply to yours. The sections used in the template are suggestions for most open source projects. Also keep in mind that while a README can be too long and detailed, too long is better than too short. If you think your README is too long, consider utilizing another form of documentation rather than cutting out information.
+JSON analysis files:
+- `skill_gap_analysis.json` - Missing skills + learning roadmap
+- `keyword_coverage.json` - Before/after skill comparison
+- `change_justifications.json` - Explanation for each change
+- `match_evaluation.json` - Detailed score breakdown
+- `execution_trace_<uuid>.json` - Agent execution log
+- `metadata.json` - Summary metrics
 
-## Name
-Choose a self-explaining name for your project.
+## Testing
+```bash
+# Run all tests
+pytest tests/ -v
 
-## Description
-Let people know what your project can do specifically. Provide context and add a link to any reference visitors might be unfamiliar with. A list of Features or a Background subsection can also be added here. If there are alternatives to your project, this is a good place to list differentiating factors.
+# With coverage
+pytest tests/ --cov=tools --cov=utils -v
+```
 
-## Badges
-On some READMEs, you may see small images that convey metadata, such as whether or not all the tests are passing for the project. You can use Shields to add some to your README. Many services also have instructions for adding a badge.
+## Project Structure
+```
+.
+├── agents/              # Agent definitions
+├── tasks/               # Task definitions with prompts
+├── tools/               # Evaluation and analysis logic
+├── utils/               # Execution tracing
+├── llm/                 # LLM configuration
+├── data/
+│   ├── jobs/           # Job postings (.txt files)
+│   ├── resumes/        # Resume files
+│   └── outputs/        # Generated outputs
+├── tests/              # Test suite
+├── main.py             # Single job CLI
+├── batch_run.py        # Batch processing CLI
+└── job_comparison.py   # Job ranking CLI
+```
 
-## Visuals
-Depending on what you are making, it can be a good idea to include screenshots or even a video (you'll frequently see GIFs rather than actual videos). Tools like ttygif can help, but check out Asciinema for a more sophisticated method.
+## Customization
 
-## Installation
-Within a particular ecosystem, there may be a common way of installing things, such as using Yarn, NuGet, or Homebrew. However, consider the possibility that whoever is reading your README is a novice and would like more guidance. Listing specific steps helps remove ambiguity and gets people to using your project as quickly as possible. If it only runs in a specific context like a particular programming language version or operating system or has dependencies that have to be installed manually, also add a Requirements subsection.
+**Add jobs:** Place `.txt` files in `data/jobs/`
 
-## Usage
-Use examples liberally, and show the expected output if you can. It's helpful to have inline the smallest example of usage that you can demonstrate, while providing links to more sophisticated examples if they are too long to reasonably include in the README.
+**Change resume:** Update `data/resumes/base_resume.txt`
 
-## Support
-Tell people where they can go to for help. It can be any combination of an issue tracker, a chat room, an email address, etc.
+**Modify prompts:** Edit `tasks/*.py` files
 
-## Roadmap
-If you have ideas for releases in the future, it is a good idea to list them in the README.
+**Adjust creativity:**
+```python
+llm = get_openai_llm(model="gpt-4o-mini", temperature=0.5)  # 0.0-1.0
+```
 
-## Contributing
-State if you are open to contributions and what your requirements are for accepting them.
+## Key Features
 
-For people who want to make changes to your project, it's helpful to have some documentation on how to get started. Perhaps there is a script that they should run or some environment variables that they need to set. Make these steps explicit. These instructions could also be useful to your future self.
+### Explainability
+Every resume change includes what changed, why, and which job requirement caused it.
 
-You can also document commands to lint the code or run tests. These steps help to ensure high code quality and reduce the likelihood that the changes inadvertently break something. Having instructions for running tests is especially helpful if it requires external setup, such as starting a Selenium server for testing in a browser.
+### Skill Gap Analysis
+Identifies missing skills, creates monthly learning plan, suggests portfolio projects.
 
-## Authors and acknowledgment
-Show your appreciation to those who have contributed to the project.
+### Keyword Coverage
+Before/after comparison showing added skills and improvement percentage.
 
-## License
-For open source projects, say how it is licensed.
+### Execution Tracing
+Unique run ID, agent timestamps, observability
 
-## Project status
-If you have run out of energy or time for your project, put a note at the top of the README saying that development has slowed down or stopped completely. Someone may choose to fork your project or volunteer to step in as a maintainer or owner, allowing your project to keep going. You can also make an explicit request for maintainers.
+### Job Comparison
+Ranks jobs by compatibility, recommends application order
+
+## Troubleshooting
+
+| Problem | Solution |
+|---------|----------|
+| Model not found error | Check API key and model name |
+| ImportError | Ensure all required files created |
+| No outputs | Check `data/outputs/` exists |
