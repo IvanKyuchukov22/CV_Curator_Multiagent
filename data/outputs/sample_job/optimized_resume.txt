@@ -1,19 +1,25 @@
 Alex Johnson
 Amsterdam, NL
 alex.johnson@email.com
+
 LinkedIn: linkedin.com/in/alexjohnson
 GitHub: github.com/alexjohnson
 
-Computer Science graduate with a focus on data analysis and statistics. Proficient in Python, SQL, Pandas, NumPy, and Data Visualization (Tableau or Power BI). Experience working with large datasets and familiarity with machine learning concepts. Comfortable using Git or version control systems.
+Profile
+
+Computer Science graduate with strong proficiency in Python and extensive technical experience in data analysis, software development, and systems engineering. Skilled in collecting, cleaning, and analyzing structured datasets, with a keen interest in applying technical skills to real-world data-driven problems across various industries.
 
 Education
+
 Bachelor of Science in Computer Science
 University of Amsterdam
 2020 – 2024
+
 Relevant coursework:
+
 Data Structures & Algorithms
 Databases and Information Systems
-Machine Learning (focus on statistics)
+Machine Learning
 Software Engineering
 Operating Systems
 Computer Networks
@@ -21,32 +27,93 @@ Human-Computer Interaction
 Distributed Systems
 
 Technical Skills
-Programming Languages: Python, SQL
-Frameworks & Libraries: Pandas, NumPy
-Databases: Relational Databases (PostgreSQL, MySQL)
-Tools & Platforms: Git, GitHub, Docker, Linux
-Other: Unit testing
+
+Programming Languages
+
+Python, Java, C++, JavaScript, SQL
+
+Frameworks & Libraries
+
+pandas, NumPy, scikit-learn
+
+Databases
+
+PostgreSQL, MySQL
+
+Tools & Platforms
+
+Git, GitHub, Docker
+
+Other
+
+REST APIs
+Basic data visualization
+Unit testing
+Agile / Scrum methodologies
 
 Professional Experience
-Junior Data Analyst Intern
-Company Name – Amsterdam
-2023 – Present
-Collect, clean, and analyze structured datasets
-Create dashboards and reports to communicate insights
-Support senior analysts with ad-hoc data requests
-Work with cross-functional teams to understand data needs
-Document data processes and methodologies
+
+Software Development Intern
+
+TechNova Solutions – Amsterdam
+Summer 2023
+
+- Assisted in developing backend services for internal applications, focusing on data processing and analysis.
+- Wrote Python and Java code to support existing systems, enhancing data handling capabilities.
+- Participated in sprint planning and code reviews, contributing to team collaboration and project documentation.
+- Helped debug and maintain legacy codebases, ensuring data integrity and system reliability.
 
 Student Assistant – Computer Science Department
+
 University of Amsterdam
 2022 – 2023
-Assisted students during lab sessions (Python, SQL)
-Graded assignments and provided feedback
-Helped maintain course documentation
+
+- Supported teaching staff in programming courses, focusing on data analysis and visualization techniques.
+- Assisted students during lab sessions (Python, Java), emphasizing data handling and statistical methods.
+- Graded assignments and provided feedback, fostering a deeper understanding of data analysis concepts.
+
+Part-Time IT Support Assistant
+
+Campus IT Services
+2021 – 2022
+
+- Provided technical support to students and staff, troubleshooting software and hardware issues related to data management.
+- Assisted with system setup and maintenance, documenting recurring technical problems for data integrity.
 
 Projects
+
 Data Analysis Project – Urban Mobility Patterns
-Analyzed public transport datasets using Python
-Cleaned and processed large CSV files
-Performed exploratory data analysis
-Presented findings in written reports
+
+- Analyzed public transport datasets using Python, focusing on data cleaning and exploratory analysis.
+- Created visual reports to communicate insights and findings effectively.
+
+Web Application Project – Event Management System
+
+- Built a full-stack web application using Flask and PostgreSQL, implementing user authentication and data management features.
+- Collaborated in a small team using Git, enhancing version control practices.
+
+Machine Learning Coursework Project
+
+- Implemented basic classification models using scikit-learn, evaluating model performance with statistical metrics.
+- Wrote a technical report explaining methods and results, contributing to academic discourse on data analysis.
+
+Research & Academic Activities
+
+- Participated in a small research seminar on applied machine learning, focusing on data-driven decision making.
+- Read and summarized academic papers, presenting findings to peers to enhance understanding of data methodologies.
+
+Soft Skills
+
+- Analytical thinking
+- Problem solving
+- Communication
+- Team collaboration
+- Time management
+
+Interests
+
+- Technology and innovation
+- Data-driven decision making
+- Software architecture
+- Applied AI
+- Sustainability and smart cities

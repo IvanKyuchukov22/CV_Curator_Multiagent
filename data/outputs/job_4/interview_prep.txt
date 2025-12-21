@@ -1,0 +1,84 @@
+INTERVIEW PREPARATION
+================================================================================
+
+Q1: Can you explain your experience with Python and how you've used it in machine learning projects?
+
+Talking Points:
+  • During my internship at TechNova Solutions, I developed backend services using Python, which enhanced my programming skills.
+  • In my machine learning coursework project, I implemented classification models using scikit-learn, focusing on model performance evaluation.
+  • I also analyzed public transport datasets in a data analysis project, applying machine learning techniques with Python to derive insights.
+
+--------------------------------------------------------------------------------
+
+Q2: What machine learning concepts are you familiar with, and how have you applied them in your projects?
+
+Talking Points:
+  • I have a solid understanding of supervised and unsupervised learning, which I applied in my coursework project using classification models.
+  • I conducted experiments to refine models and wrote a technical report detailing methods and results, showcasing my analytical skills.
+  • My participation in a research seminar on applied machine learning allowed me to summarize and present findings, deepening my understanding of the field.
+
+--------------------------------------------------------------------------------
+
+Q3: Describe a time when you had to analyze model performance. What metrics did you use?
+
+Talking Points:
+  • In my machine learning coursework project, I focused on evaluating model performance using metrics such as accuracy, precision, and recall.
+  • I conducted experiments to compare different models and selected the best-performing one based on these metrics.
+  • This experience taught me the importance of thorough analysis in ensuring the effectiveness of machine learning models.
+
+--------------------------------------------------------------------------------
+
+Q4: How do you approach experimentation and prototyping in machine learning?
+
+Talking Points:
+  • I believe in an iterative approach to experimentation, where I test various algorithms and parameters to find the optimal solution.
+  • In my projects, I documented my experiments and results, which helped me refine my models and improve their performance.
+  • Collaboration with peers during my coursework allowed me to gain insights and feedback, enhancing the prototyping process.
+
+--------------------------------------------------------------------------------
+
+Q5: What tools and libraries have you used in your machine learning projects?
+
+Talking Points:
+  • I have experience using scikit-learn for implementing machine learning models, as well as pandas and NumPy for data manipulation and analysis.
+  • During my data analysis project, I utilized these libraries to clean and process large datasets effectively.
+  • I am also familiar with version control tools like Git, which I used in collaborative projects to manage code and track changes.
+
+--------------------------------------------------------------------------------
+
+Q6: Can you give an example of a challenging problem you faced in a project and how you resolved it?
+
+Talking Points:
+  • While working on my data analysis project, I encountered issues with missing data, which could skew my results.
+  • I researched various imputation techniques and decided to use mean imputation, which allowed me to maintain the integrity of my dataset.
+  • This experience taught me the importance of data quality in machine learning and how to address challenges proactively.
+
+--------------------------------------------------------------------------------
+
+Q7: What interests you about applied AI research, and how do you stay updated in this field?
+
+Talking Points:
+  • I am fascinated by the potential of AI to solve real-world problems, particularly in areas like sustainability and smart cities.
+  • I actively participate in research seminars and read academic papers to stay informed about the latest developments in applied AI.
+  • My coursework and projects reflect my commitment to understanding and contributing to this evolving field.
+
+--------------------------------------------------------------------------------
+
+Q8: How do you prioritize tasks when working on multiple projects simultaneously?
+
+Talking Points:
+  • I use time management techniques, such as the Eisenhower Matrix, to prioritize tasks based on urgency and importance.
+  • During my internship, I balanced multiple responsibilities by setting clear deadlines and breaking tasks into manageable steps.
+  • This approach helped me maintain productivity and ensure that I met project goals without compromising quality.
+
+--------------------------------------------------------------------------------
+
+Q9: What do you believe are the key skills for a Junior Machine Learning Engineer?
+
+Talking Points:
+  • I believe strong programming skills, particularly in Python, are essential for implementing machine learning models effectively.
+  • Analytical thinking and problem-solving abilities are crucial for evaluating model performance and refining algorithms.
+  • Collaboration and communication skills are also important, as machine learning projects often involve teamwork and sharing insights.
+
+--------------------------------------------------------------------------------
+

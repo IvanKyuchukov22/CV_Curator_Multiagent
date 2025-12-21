@@ -1,44 +1,111 @@
-Alex Johnson
-Amsterdam, NL
-alex.johnson@email.com
-LinkedIn: linkedin.com/in/alexjohnson
-GitHub: github.com/alexjohnson
+Alex Johnson  
+Amsterdam, NL  
+alex.johnson@email.com  
 
-Computer Science graduate with a Degree in Computer Science and strong analytical skills, comfortable working with data and technical concepts. Good communication abilities. Interested in applying technical skills to real-world problems across different industries, particularly client projects focused on technology-driven transformation.
+LinkedIn: linkedin.com/in/alexjohnson  
+GitHub: github.com/alexjohnson  
 
-Education
-Bachelor of Science in Computer Science
-University of Amsterdam
-2020 – 2024
-Relevant coursework:
-Data Structures & Algorithms
-Databases and Information Systems
-Machine Learning
-Software Engineering
-Operating Systems
-Computer Networks
-Human-Computer Interaction
-Distributed Systems
+Profile  
+Computer Science graduate with strong analytical skills and broad technical experience across software development, data analysis, and consulting-oriented projects. Comfortable working with multiple programming languages, tools, and problem domains. Interested in applying technical skills to real-world business and strategy problems across different industries.
 
-Technical Skills
-Programming Languages: Python, Java, C++, JavaScript, SQL
-Basic experience with Bash and R
-Frameworks & Libraries: pandas, NumPy, scikit-learn, Flask, Spring Boot, React (basic), Node.js
-Databases: PostgreSQL, MySQL (basic) MongoDB (basic)
-Tools & Platforms: Git, GitHub, Docker, Linux, Windows, VS Code, IntelliJ IDEA
-Other: REST APIs, Basic data visualization, Unit testing, Agile / Scrum methodologies
+Education  
+Bachelor of Science in Computer Science  
+University of Amsterdam  
+2020 – 2024  
 
-Professional Experience
-Junior Technology Consultant – StratEdge Consulting – Amsterdam
-(Position applied for)
+Relevant coursework:  
+- Data Structures & Algorithms  
+- Databases and Information Systems  
+- Machine Learning  
+- Software Engineering  
+- Operating Systems  
+- Computer Networks  
+- Human-Computer Interaction  
+- Distributed Systems  
 
-Responsibilities:
-- Analyze client data and systems
-- Support consultants with technical analysis
-- Prepare reports and presentations
-- Communicate findings to stakeholders
+Technical Skills  
+Programming Languages  
+- Python, Java, C++, JavaScript, SQL  
+- Basic experience with Bash and R  
 
+Frameworks & Libraries  
+- pandas, NumPy, scikit-learn  
+- Flask, Spring Boot  
+- React (basic), Node.js  
 
-Resume Diff:
-- Added: Junior Technology Consultant – StratEdge Consulting – Amsterdam (Position applied for)
-- Removed: Software Development Intern, Student Assistant – Computer Science Department, Part-Time IT Support Assistant, Research & Academic Activities, Interests
+Databases  
+- PostgreSQL, MySQL  
+- MongoDB (basic)  
+
+Tools & Platforms  
+- Git, GitHub, Docker  
+- Linux, Windows  
+- VS Code, IntelliJ IDEA  
+
+Other  
+- REST APIs  
+- Basic data visualization  
+- Unit testing  
+- Agile / Scrum methodologies  
+
+Professional Experience  
+Software Development Intern  
+TechNova Solutions – Amsterdam  
+Summer 2023  
+- Assisted in developing backend services for internal applications, contributing to technology consulting efforts.  
+- Wrote Python and Java code to support existing systems, enhancing technical analysis capabilities.  
+- Participated in sprint planning and code reviews, improving team collaboration and communication.  
+- Helped debug and maintain legacy codebases, ensuring system reliability for client-facing projects.  
+  
+Student Assistant – Computer Science Department  
+University of Amsterdam  
+2022 – 2023  
+- Supported teaching staff in programming courses, enhancing communication abilities with students.  
+- Assisted students during lab sessions (Python, Java), fostering a collaborative learning environment.  
+- Graded assignments and provided feedback, honing analytical skills in evaluating technical work.  
+- Helped maintain course documentation, ensuring clarity and organization in educational materials.  
+  
+Part-Time IT Support Assistant  
+Campus IT Services  
+2021 – 2022  
+- Provided technical support to students and staff, developing client-facing skills.  
+- Troubleshot software and hardware issues, enhancing problem-solving abilities.  
+- Assisted with system setup and maintenance, ensuring operational efficiency.  
+- Documented recurring technical problems, contributing to improved support strategies.  
+  
+Projects  
+Data Analysis Project – Urban Mobility Patterns  
+- Analyzed public transport datasets using Python, applying data analysis skills to real-world scenarios.  
+- Cleaned and processed large CSV files, preparing data for stakeholder presentations.  
+- Performed exploratory data analysis, communicating findings in written reports.  
+  
+Web Application Project – Event Management System  
+- Built a full-stack web application using Flask and PostgreSQL, demonstrating technical analysis and development skills.  
+- Implemented user authentication and CRUD functionality, enhancing user experience.  
+- Collaborated in a small team using Git, improving teamwork and communication.  
+  
+Machine Learning Coursework Project  
+- Implemented basic classification models using scikit-learn, showcasing analytical skills in data-driven decision making.  
+- Evaluated model performance using standard metrics, preparing reports on findings.  
+  
+Systems Programming Assignment  
+- Developed multithreaded applications in C++, gaining experience in low-level programming and debugging.  
+- Worked with memory management and synchronization, enhancing technical proficiency.  
+  
+Research & Academic Activities  
+- Participated in a small research seminar on applied machine learning, analyzing technical concepts.  
+- Read and summarized academic papers, improving communication skills through presentations to peers.  
+  
+Soft Skills  
+- Strong analytical thinking  
+- Effective problem solving  
+- Excellent communication  
+- Team collaboration  
+- Time management  
+
+Interests  
+- Technology and innovation  
+- Data-driven decision making  
+- Software architecture  
+- Applied AI  
+- Sustainability and smart cities  

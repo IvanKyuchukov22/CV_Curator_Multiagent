@@ -17,13 +17,28 @@ def load_jobs():
     ]
 
 
-def save_job_outputs(job_name, optimized_output):
+def save_job_outputs(job_name, optimized_output, cover_letter_output, interview_prep_output):
     job_dir = os.path.join(OUTPUT_DIR, job_name)
     os.makedirs(job_dir, exist_ok=True)
 
     # Save optimized resume
     with open(os.path.join(job_dir, "optimized_resume.txt"), "w", encoding="utf-8") as f:
         f.write(optimized_output.optimized_resume_text)
+
+    # Save cover letter
+    with open(os.path.join(job_dir, "cover_letter.txt"), "w", encoding="utf-8") as f:
+        f.write(cover_letter_output.cover_letter_text)
+
+    # Save interview prep
+    with open(os.path.join(job_dir, "interview_prep.txt"), "w", encoding="utf-8") as f:
+        f.write("INTERVIEW PREPARATION\n")
+        f.write("=" * 80 + "\n\n")
+        for i, qa in enumerate(interview_prep_output.questions, 1):
+            f.write(f"Q{i}: {qa.question}\n\n")
+            f.write("Talking Points:\n")
+            for point in qa.talking_points:
+                f.write(f"  • {point}\n")
+            f.write("\n" + "-" * 80 + "\n\n")
 
     # Save metadata
     metadata = {
@@ -39,7 +54,7 @@ def save_job_outputs(job_name, optimized_output):
 def run_batch():
     os.makedirs(OUTPUT_DIR, exist_ok=True)
 
-    llm = get_ollama_llm(model="mistral", temperature=0.2)
+    llm = get_ollama_llm(model="gpt-4o-mini", temperature=0.2)
 
     with open(RESUME_PATH, encoding="utf-8") as f:
         base_resume = f.read()
@@ -54,8 +69,10 @@ def run_batch():
         result = crew.kickoff()
 
         optimized_output = result.tasks_output[1].pydantic
+        cover_letter_output = result.tasks_output[2].pydantic
+        interview_prep_output = result.tasks_output[3].pydantic
 
-        save_job_outputs(job_name, optimized_output)
+        save_job_outputs(job_name, optimized_output, cover_letter_output, interview_prep_output)
 
         summary.append({
             "job": job_name,
@@ -70,7 +87,7 @@ def run_batch():
     return summary
 
 
-#Entry point
+# Entry point
 if __name__ == "__main__":
     summary = run_batch()
     print_summary_table(summary)

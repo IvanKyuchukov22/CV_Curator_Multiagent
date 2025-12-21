@@ -1,19 +1,10 @@
 {
-  "match_score": 85.0,
+  "match_score": 95.0,
   "added_keywords": [
-    "Data Visualization",
-    "Tableau",
-    "Power BI"
+    "Data Analysis",
+    "Dashboards",
+    "Statistics",
+    "Data Visualization"
   ],
-  "removed_content": [
-    "Software Development",
-    "Systems Engineering",
-    "Research-oriented projects",
-    "REST APIs",
-    "Agile / Scrum methodologies",
-    "Machine Learning Coursework Project",
-    "Systems Programming Assignment",
-    "Research & Academic Activities",
-    "Soft Skills"
-  ]
+  "removed_content": []
 }

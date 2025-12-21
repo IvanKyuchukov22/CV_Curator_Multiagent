@@ -1,70 +1,108 @@
-Alex Johnson
-Amsterdam, NL
-alex.johnson@email.com
-LinkedIn: linkedin.com/in/alexjohnson
-GitHub: github.com/alexjohnson
+Alex Johnson  
+Amsterdam, NL  
+alex.johnson@email.com  
 
-IT Support / Systems Assistant with a Technical background in Computer Science and broad experience across software development, data analysis, systems engineering, and research-oriented projects. Comfortable working with multiple programming languages, tools, and problem domains. Interested in applying technical skills to real-world problems in the IT support field.
+LinkedIn: linkedin.com/in/alexjohnson  
+GitHub: github.com/alexjohnson  
 
-Education
-Bachelor of Science in Computer Science
-University of Amsterdam
-2020 – 2024
-Relevant coursework:
-Data Structures & Algorithms
-Databases and Information Systems
-Machine Learning
-Software Engineering
-Operating Systems
-Computer Networks
-Human-Computer Interaction
-Distributed Systems
+Profile  
+Computer Science graduate with a strong technical background in IT and software development. Experienced in providing technical support, troubleshooting software and hardware issues, and assisting with system setup and maintenance. Adept at communicating complex technical concepts clearly and effectively. Passionate about applying technical skills to real-world problems across various industries.
 
-Technical Skills
-Programming Languages
-Python, Java, C++, JavaScript, SQL
-Basic experience with Bash and R
-Frameworks & Libraries
-pandas, NumPy, scikit-learn
-Flask, Spring Boot
-React (basic), Node.js
-Databases
-PostgreSQL, MySQL
-MongoDB (basic)
-Tools & Platforms
-Git, GitHub, Docker
-Linux, Windows
-VS Code, IntelliJ IDEA
-Other
-REST APIs
-Basic data visualization
-Unit testing
-Agile / Scrum methodologies
+Education  
+Bachelor of Science in Computer Science  
+University of Amsterdam  
+2020 – 2024  
 
-Professional Experience
-IT Support Assistant (Part-Time)
-Campus IT Services
-2021 – 2022
-Provided first-line technical support to students and staff
-Troubleshot software and hardware issues
-Assisted with system setup and maintenance
-Documented recurring technical problems
+Relevant coursework:  
+- Data Structures & Algorithms  
+- Databases and Information Systems  
+- Machine Learning  
+- Software Engineering  
+- Operating Systems  
+- Computer Networks  
+- Human-Computer Interaction  
+- Distributed Systems  
 
-Research & Academic Activities
-Participated in a small research seminar on applied machine learning
-Read and summarized academic papers
-Presented findings to peers
+Technical Skills  
+Programming Languages  
+- Python, Java, C++, JavaScript, SQL  
+- Basic experience with Bash and R  
 
-Soft Skills
-Analytical thinking
-Problem solving
-Communication
-Team collaboration
-Time management
+Frameworks & Libraries  
+- pandas, NumPy, scikit-learn  
+- Flask, Spring Boot  
+- React (basic), Node.js  
 
-Interests
-Technology and innovation
-Data-driven decision making
-Software architecture
-Applied AI
-Sustainability and smart cities
+Databases  
+- PostgreSQL, MySQL  
+- MongoDB (basic)  
+
+Tools & Platforms  
+- Git, GitHub, Docker  
+- Linux, Windows  
+- VS Code, IntelliJ IDEA  
+
+Other  
+- REST APIs  
+- Basic data visualization  
+- Unit testing  
+- Agile / Scrum methodologies  
+
+Professional Experience  
+IT Support Assistant  
+Campus IT Services  
+2021 – 2022  
+- Provided first-line technical support to students and staff, troubleshooting software and hardware issues.  
+- Assisted with system setup and maintenance, ensuring optimal performance of IT resources.  
+- Documented recurring technical problems and solutions to improve future support processes.  
+
+Software Development Intern  
+TechNova Solutions – Amsterdam  
+Summer 2023  
+- Assisted in developing backend services for internal applications, enhancing system functionality.  
+- Wrote Python and Java code to support existing systems, contributing to software improvements.  
+- Participated in sprint planning and code reviews, fostering team collaboration and code quality.  
+- Helped debug and maintain legacy codebases, ensuring system reliability.  
+
+Student Assistant – Computer Science Department  
+University of Amsterdam  
+2022 – 2023  
+- Supported teaching staff in programming courses, enhancing student learning experiences.  
+- Assisted students during lab sessions (Python, Java), providing guidance and support.  
+- Graded assignments and provided constructive feedback to improve student performance.  
+- Helped maintain course documentation for clarity and accessibility.  
+
+Projects  
+Data Analysis Project – Urban Mobility Patterns  
+- Analyzed public transport datasets using Python, providing insights into urban mobility trends.  
+- Cleaned and processed large CSV files, ensuring data integrity for analysis.  
+- Performed exploratory data analysis and presented findings in comprehensive reports.  
+
+Web Application Project – Event Management System  
+- Built a full-stack web application using Flask and PostgreSQL, implementing user authentication and CRUD functionality.  
+- Collaborated in a small team using Git, enhancing teamwork and project management skills.  
+
+Machine Learning Coursework Project  
+- Implemented basic classification models using scikit-learn, evaluating model performance with standard metrics.  
+- Wrote a technical report explaining methods and results, demonstrating analytical skills.  
+
+Systems Programming Assignment  
+- Developed multithreaded applications in C++, gaining experience in memory management and synchronization.  
+- Debugged low-level issues, enhancing problem-solving skills.  
+
+Research & Academic Activities  
+- Participated in a small research seminar on applied machine learning, summarizing academic papers and presenting findings to peers.  
+
+Soft Skills  
+- Analytical thinking  
+- Problem solving  
+- Communication  
+- Team collaboration  
+- Time management  
+
+Interests  
+- Technology and innovation  
+- Data-driven decision making  
+- Software architecture  
+- Applied AI  
+- Sustainability and smart cities  

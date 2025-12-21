@@ -1,16 +1,22 @@
 Alex Johnson
 Amsterdam, NL
 alex.johnson@email.com
+
 LinkedIn: linkedin.com/in/alexjohnson
 GitHub: github.com/alexjohnson
 
-Computer Science graduate with a focus on data analysis and urban analytics. Broad technical experience across software development, research-oriented projects, and familiarity with multiple programming languages, tools, and problem domains.
+Profile
+
+Computer Science graduate with a strong foundation in data analysis and software development. Proficient in Python and SQL, with hands-on experience in analyzing structured datasets and creating insightful reports. Passionate about urban analytics and leveraging data to solve real-world problems.
 
 Education
+
 Bachelor of Science in Computer Science
 University of Amsterdam
 2020 – 2024
+
 Relevant coursework:
+
 Data Structures & Algorithms
 Databases and Information Systems
 Machine Learning
@@ -21,27 +27,91 @@ Human-Computer Interaction
 Distributed Systems
 
 Technical Skills
-Programming Languages: Python, SQL, Basic experience with Bash and R
-Frameworks & Libraries: pandas, NumPy, scikit-learn
-Databases: PostgreSQL, MySQL (basic)
-Tools & Platforms: Git, GitHub, Docker, Linux, Windows, VS Code, IntelliJ IDEA
-Other: REST APIs, Basic data visualization, Unit testing, Agile / Scrum methodologies
+
+Programming Languages
+
+Python, SQL, Java, C++, JavaScript
+
+Frameworks & Libraries
+
+pandas, NumPy, scikit-learn
+
+Databases
+
+PostgreSQL, MySQL
+
+Tools & Platforms
+
+Git, GitHub, Docker
+Linux, Windows
+
+Other
+
+REST APIs
+Basic data visualization
+Unit testing
+Agile / Scrum methodologies
 
 Professional Experience
-Junior Data Analyst – UrbanInsights
-Amsterdam
-2023 – Present
-Analyze structured datasets using Python
-Write SQL queries to extract data from databases
-Create reports and dashboards
-Support senior analysts with data preparation
 
-Skills:
-Degree in Data Science, Computer Science, or similar
-Python and SQL experience
-Familiarity with pandas and NumPy
-Basic statistics knowledge
+Data Analyst Intern
+TechNova Solutions – Amsterdam
+Summer 2023
 
-Resume Diff:
-- Removed unrelated professional experiences
-- Added focus on data analysis and urban analytics
+Analyzed structured datasets using Python and SQL to extract meaningful insights.
+Developed reports and dashboards to visualize data findings for internal stakeholders.
+Collaborated with senior analysts to support data preparation and analysis tasks.
+Participated in sprint planning and code reviews, enhancing team collaboration.
+
+Student Assistant – Computer Science Department
+University of Amsterdam
+2022 – 2023
+
+Supported teaching staff in programming courses, focusing on Python and Java.
+Assisted students during lab sessions and provided feedback on assignments.
+Maintained course documentation and contributed to curriculum development.
+
+Part-Time IT Support Assistant
+Campus IT Services
+2021 – 2022
+
+Provided technical support to students and staff, troubleshooting software and hardware issues.
+Documented recurring technical problems to improve support processes.
+
+Projects
+
+Data Analysis Project – Urban Mobility Patterns
+
+Analyzed public transport datasets using Python and pandas.
+Cleaned and processed large CSV files, performing exploratory data analysis.
+Presented findings in written reports, highlighting key insights and trends.
+
+Web Application Project – Event Management System
+
+Built a full-stack web application using Flask and PostgreSQL, implementing user authentication and CRUD functionality.
+Collaborated in a small team using Git for version control.
+
+Machine Learning Coursework Project
+
+Implemented basic classification models using scikit-learn, evaluating model performance with standard metrics.
+Wrote a technical report explaining methods and results.
+
+Research & Academic Activities
+
+Participated in a small research seminar on applied machine learning, summarizing academic papers and presenting findings to peers.
+
+Soft Skills
+
+Analytical thinking
+Problem solving
+Communication
+Team collaboration
+Time management
+
+Interests
+
+Technology and innovation
+Data-driven decision making
+Software architecture
+Applied AI
+Sustainability and smart cities

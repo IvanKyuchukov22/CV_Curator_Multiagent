@@ -1,0 +1,23 @@
+Alex Johnson
+Amsterdam, NL
+alex.johnson@email.com
+
+[Date]
+
+Hiring Manager
+[Company Name]
+[Company Address]
+
+Dear Hiring Manager,
+
+I am writing to express my enthusiasm for the Junior Data Analyst position at [Company Name] as advertised. With a Bachelor’s degree in Computer Science from the University of Amsterdam and hands-on experience in data analysis, I am excited about the opportunity to contribute to your team, particularly in the realm of urban analytics, which aligns perfectly with my passion for leveraging data to address real-world challenges.
+
+During my recent internship at TechNova Solutions, I honed my skills in analyzing structured datasets using Python and SQL. I successfully developed reports and dashboards that provided valuable insights for internal stakeholders, demonstrating my ability to translate complex data into actionable information. My familiarity with libraries such as pandas and NumPy allowed me to efficiently clean and process data, ensuring accuracy in my analyses. Additionally, my coursework in Data Structures and Machine Learning has equipped me with a solid foundation in statistics, further enhancing my analytical capabilities.
+
+I am particularly drawn to this role at [Company Name] because of your commitment to utilizing data for urban development and sustainability. My project analyzing public transport datasets not only sharpened my technical skills but also deepened my interest in urban analytics. I am eager to bring my analytical thinking, problem-solving abilities, and collaborative spirit to your team, supporting senior analysts in data preparation and contributing to impactful projects.
+
+Thank you for considering my application. I am looking forward to the opportunity to discuss how my background, skills, and enthusiasm for data analysis can contribute to the innovative work at [Company Name]. I am excited about the possibility of joining your team and making a meaningful impact.
+
+Sincerely,
+
+Alex Johnson

@@ -1,0 +1,25 @@
+Alex Johnson  
+Amsterdam, NL  
+alex.johnson@email.com  
+
+[Today’s Date]  
+
+Hiring Manager  
+[Company Name]  
+[Company Address]  
+
+Dear Hiring Manager,
+
+I am writing to express my enthusiasm for the IT Support / Systems Assistant position at [Company Name] as advertised. With a Bachelor of Science in Computer Science and hands-on experience in technical support, I am excited about the opportunity to contribute to your team by providing exceptional first-line support and troubleshooting services.
+
+During my tenure as an IT Support Assistant at Campus IT Services, I successfully provided first-line technical support to both students and staff, effectively troubleshooting various software and hardware issues. My role involved assisting with system setup and maintenance, where I ensured optimal performance of IT resources. I documented recurring technical problems and solutions, which not only improved our support processes but also enhanced the overall user experience. This experience has equipped me with a solid foundation in both Windows and Linux environments, aligning perfectly with the requirements of the role at [Company Name].
+
+In addition to my technical skills, I pride myself on my ability to communicate complex technical concepts clearly and effectively. My experience as a Student Assistant in the Computer Science Department allowed me to support teaching staff and assist students during lab sessions, further honing my communication skills. I believe that my ability to convey technical information in an accessible manner will be a valuable asset in providing support to your team and clients.
+
+I am particularly drawn to [Company Name] because of its commitment to innovation and excellence in IT services. I am eager to bring my technical background and problem-solving skills to your organization, contributing to a collaborative and efficient work environment. Thank you for considering my application. I look forward to the opportunity to discuss how I can support your team in delivering outstanding IT solutions.
+
+Sincerely,  
+Alex Johnson  
+
+[LinkedIn: linkedin.com/in/alexjohnson]  
+[GitHub: github.com/alexjohnson]

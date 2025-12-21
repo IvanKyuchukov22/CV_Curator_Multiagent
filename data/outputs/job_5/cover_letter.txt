@@ -1,0 +1,26 @@
+Alex Johnson  
+Amsterdam, NL  
+alex.johnson@email.com  
+
+[Date]  
+
+[Hiring Manager's Name]  
+[Company Name]  
+[Company Address]  
+
+Dear [Hiring Manager's Name],  
+
+I am writing to express my enthusiasm for the Junior Technology Consultant position at [Company Name] as advertised. With a Bachelor of Science in Computer Science from the University of Amsterdam and hands-on experience in software development and data analysis, I am excited about the opportunity to contribute to your team and help clients leverage technology for strategic advantage.
+
+During my recent internship at TechNova Solutions, I played a key role in developing backend services that supported technology consulting efforts. This experience honed my analytical skills as I wrote Python and Java code to enhance existing systems, directly aligning with the responsibilities of analyzing client data and systems outlined in the job description. Additionally, my role involved collaborating with team members during sprint planning and code reviews, which improved my communication abilities and prepared me to effectively communicate findings to stakeholders.
+
+My academic projects, such as analyzing urban mobility patterns and developing a full-stack web application, further demonstrate my capability to work with data and technical concepts. In these projects, I not only applied my programming skills but also prepared detailed reports and presentations to communicate insights, showcasing my ability to prepare reports and presentations as required for this role. Furthermore, my part-time experience in IT support has equipped me with client-facing skills, allowing me to effectively troubleshoot issues and enhance user experience.
+
+I am particularly drawn to [Company Name] because of its commitment to innovation and strategic technology solutions. I am eager to bring my strong analytical thinking, problem-solving abilities, and passion for technology to your team. I believe my background and skills make me a great fit for the Junior Technology Consultant role, and I am excited about the possibility of contributing to your success.
+
+Thank you for considering my application. I look forward to the opportunity to discuss how I can contribute to [Company Name] in more detail.
+
+Sincerely,  
+Alex Johnson  
+[LinkedIn Profile]  
+[GitHub Profile]

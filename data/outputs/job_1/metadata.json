@@ -1,16 +1,12 @@
 {
-  "match_score": 75.0,
+  "match_score": 95.0,
   "added_keywords": [
-    "UrbanInsights",
-    "Amsterdam",
-    "urban analytics"
+    "Data Analyst",
+    "Urban Analytics",
+    "Data Science",
+    "Statistics",
+    "Reports",
+    "Dashboards"
   ],
-  "removed_content": [
-    "Software Development Intern",
-    "Student Assistant \u2013 Computer Science Department",
-    "Part-Time IT Support Assistant",
-    "Projects: Data Analysis Project \u2013 Urban Mobility Patterns",
-    "Projects: Web Application Project \u2013 Event Management System",
-    "Research & Academic Activities"
-  ]
+  "removed_content": []
 }

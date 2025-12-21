@@ -1,12 +1,22 @@
 Alex Johnson
 Amsterdam, NL
 alex.johnson@email.com
+
 LinkedIn: linkedin.com/in/alexjohnson
 GitHub: github.com/alexjohnson
 
-Computer Science graduate with a focus on machine learning and AI. Degree in Computer Science from the University of Amsterdam (2020-2024).
+Profile
+
+Computer Science graduate with extensive technical experience in software development, data analysis, and machine learning projects. Proficient in Python and familiar with machine learning concepts, eager to apply technical skills to real-world AI challenges across various industries.
+
+Education
+
+Bachelor of Science in Computer Science
+University of Amsterdam
+2020 – 2024
 
 Relevant coursework:
+
 Data Structures & Algorithms
 Databases and Information Systems
 Machine Learning
@@ -17,25 +27,87 @@ Human-Computer Interaction
 Distributed Systems
 
 Technical Skills
-Programming Languages: Python, Java, C++, JavaScript, SQL (Basic experience with Bash and R)
-Frameworks & Libraries: pandas, NumPy, scikit-learn, Flask, Spring Boot, React (basic), Node.js
-Databases: PostgreSQL, MySQL (Basic MongoDB)
-Tools & Platforms: Git, GitHub, Docker, Linux, Windows, VS Code, IntelliJ IDEA
-Other: REST APIs, Basic data visualization, Unit testing, Agile / Scrum methodologies
+
+Programming Languages
+
+Python, Java, C++, JavaScript, SQL
+
+Frameworks & Libraries
+
+pandas, NumPy, scikit-learn, Flask, Spring Boot, React (basic), Node.js
+
+Databases
+
+PostgreSQL, MySQL, MongoDB (basic)
+
+Tools & Platforms
+
+Git, GitHub, Docker, Linux, Windows, VS Code, IntelliJ IDEA
+
+Other
+
+REST APIs, Data visualization, Unit testing, Agile / Scrum methodologies
 
 Professional Experience
-Junior Machine Learning Engineer – VisionAI Labs
-Amsterdam
-- Implement machine learning models
-- Work with Python and ML libraries
-- Analyze model performance
-- Assist with experimentation and prototyping
 
-Education
-Bachelor of Science in Computer Science
+Software Development Intern
+
+TechNova Solutions – Amsterdam
+Summer 2023
+
+- Assisted in developing backend services for internal applications, focusing on Python and Java.
+- Participated in sprint planning and code reviews, enhancing collaboration and code quality.
+- Helped debug and maintain legacy codebases, ensuring system reliability and performance.
+
+Student Assistant – Computer Science Department
+
 University of Amsterdam
-2020 – 2024
+2022 – 2023
 
-Resume Diff:
-- Replaced 'Software Development Intern', 'Student Assistant – Computer Science Department', 'Part-Time IT Support Assistant' with 'Junior Machine Learning Engineer – VisionAI Labs'
-- Removed unrelated projects: Data Analysis Project – Urban Mobility Patterns, Web Application Project – Event Management System, Research & Academic Activities
+- Supported teaching staff in programming courses, particularly in Python and Java.
+- Assisted students during lab sessions, fostering a collaborative learning environment.
+- Graded assignments and provided constructive feedback to enhance student performance.
+
+Part-Time IT Support Assistant
+
+Campus IT Services
+2021 – 2022
+
+- Provided technical support to students and staff, troubleshooting software and hardware issues.
+- Assisted with system setup and maintenance, ensuring optimal performance of IT resources.
+- Documented recurring technical problems to improve future support efficiency.
+
+Projects
+
+Data Analysis Project – Urban Mobility Patterns
+
+- Analyzed public transport datasets using Python, applying machine learning techniques.
+- Cleaned and processed large CSV files, preparing data for analysis.
+- Performed exploratory data analysis and presented findings in comprehensive reports.
+
+Web Application Project – Event Management System
+
+- Built a full-stack web application using Flask and PostgreSQL, implementing user authentication and CRUD functionality.
+- Collaborated in a small team using Git, enhancing version control practices.
+
+Machine Learning Coursework Project
+
+- Implemented classification models using scikit-learn, focusing on model performance evaluation.
+- Conducted experiments to refine models and wrote a technical report detailing methods and results.
+
+Systems Programming Assignment
+
+- Developed multithreaded applications in C++, gaining experience in memory management and synchronization.
+- Debugged low-level issues, enhancing problem-solving skills.
+
+Research & Academic Activities
+
+- Participated in a research seminar on applied machine learning, summarizing academic papers and presenting findings to peers.
+
+Soft Skills
+
+- Analytical thinking, Problem solving, Communication, Team collaboration, Time management
+
+Interests
+
+- Technology and innovation, Data-driven decision making, Software architecture, Applied AI, Sustainability and smart cities

@@ -1,0 +1,84 @@
+INTERVIEW PREPARATION
+================================================================================
+
+Q1: Can you describe your experience with developing REST APIs using Java or Python?
+
+Talking Points:
+  • During my internship at TechNova Solutions, I developed REST APIs for internal applications using both Python and Java, which enhanced my practical skills in backend development.
+  • I focused on writing clean, maintainable code, which is crucial for long-term project sustainability and ease of collaboration.
+  • I collaborated closely with frontend developers to ensure seamless integration of APIs, which taught me the importance of cross-functional teamwork.
+
+--------------------------------------------------------------------------------
+
+Q2: What is your understanding of SQL databases and how have you applied this knowledge in your projects?
+
+Talking Points:
+  • I have a solid foundation in SQL databases from my coursework in Databases and Information Systems, where I learned about relational database design and querying.
+  • In my web application project, I implemented user authentication and CRUD functionality using PostgreSQL, which required a strong understanding of SQL.
+  • I also utilized SQL for data analysis in my Urban Mobility Patterns project, where I processed and analyzed large datasets.
+
+--------------------------------------------------------------------------------
+
+Q3: How do you ensure that your code is clean and maintainable?
+
+Talking Points:
+  • I adhere to coding standards and best practices, which I learned during my software engineering coursework and applied during my internship.
+  • I regularly participate in code reviews, which not only helps improve my own code but also fosters a culture of quality within the team.
+  • I prioritize writing unit tests to validate my code, ensuring that it functions as intended and is easier to maintain over time.
+
+--------------------------------------------------------------------------------
+
+Q4: Can you give an example of a time when you collaborated with others on a project?
+
+Talking Points:
+  • In my web application project, I worked in a small team where we used Git for version control, which facilitated collaboration and code management.
+  • I actively participated in sprint planning and daily stand-ups, which helped us stay aligned on project goals and timelines.
+  • My role involved not only backend development but also assisting frontend developers, which required clear communication and teamwork.
+
+--------------------------------------------------------------------------------
+
+Q5: What frameworks are you familiar with, and how have you used them in your projects?
+
+Talking Points:
+  • I have experience with Spring Boot, which I utilized during my internship to develop RESTful services, enhancing my understanding of Java frameworks.
+  • I also worked with Flask in my web application project, which allowed me to build a full-stack application efficiently.
+  • My familiarity with these frameworks enables me to choose the right tools for specific project requirements, improving development speed and quality.
+
+--------------------------------------------------------------------------------
+
+Q6: How do you approach debugging and maintaining legacy code?
+
+Talking Points:
+  • During my internship, I was tasked with debugging and maintaining legacy codebases, which required a systematic approach to identify and resolve issues.
+  • I utilized tools like Git to track changes and understand the history of the code, which helped me make informed decisions during debugging.
+  • I also documented recurring issues and solutions, contributing to a knowledge base that improved team efficiency.
+
+--------------------------------------------------------------------------------
+
+Q7: What motivates you to pursue a career in backend development?
+
+Talking Points:
+  • I am passionate about solving complex problems and enjoy the challenge of building efficient systems that power applications.
+  • My academic background in computer science has equipped me with the technical skills necessary for backend development, and I am eager to apply them in real-world scenarios.
+  • I am particularly interested in the impact of technology on society, and I believe backend development plays a crucial role in creating innovative solutions.
+
+--------------------------------------------------------------------------------
+
+Q8: What do you know about Docker, and how do you think it can benefit your development process?
+
+Talking Points:
+  • I have a basic understanding of Docker and its role in containerization, which allows for consistent environments across development and production.
+  • I believe Docker can significantly streamline the deployment process, making it easier to manage dependencies and configurations.
+  • I am eager to deepen my knowledge of Docker and apply it in my projects to enhance collaboration and efficiency.
+
+--------------------------------------------------------------------------------
+
+Q9: How do you stay current with new technologies and trends in software engineering?
+
+Talking Points:
+  • I regularly read industry blogs and participate in online forums to stay updated on the latest trends and best practices in software engineering.
+  • I also engage in personal projects and contribute to open-source initiatives, which allows me to experiment with new technologies hands-on.
+  • Attending workshops and seminars, such as those related to machine learning and backend development, helps me expand my knowledge and network with professionals in the field.
+
+--------------------------------------------------------------------------------
+

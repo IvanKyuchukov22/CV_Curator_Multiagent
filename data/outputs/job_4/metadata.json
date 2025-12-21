@@ -1,21 +1,11 @@
 {
-  "match_score": 85.0,
+  "match_score": 95.0,
   "added_keywords": [
-    "Junior Machine Learning Engineer",
-    "VisionAI Labs",
-    "Amsterdam",
-    "AI-powered solutions",
-    "Python",
-    "ML libraries",
-    "machine learning models",
-    "scikit-learn"
+    "Machine Learning",
+    "AI",
+    "Model Performance",
+    "Experimentation",
+    "Prototyping"
   ],
-  "removed_content": [
-    "Software Development Intern",
-    "Student Assistant \u2013 Computer Science Department",
-    "Part-Time IT Support Assistant",
-    "Projects: Data Analysis Project \u2013 Urban Mobility Patterns",
-    "Projects: Web Application Project \u2013 Event Management System",
-    "Research & Academic Activities"
-  ]
+  "removed_content": []
 }

@@ -1,17 +1,11 @@
 {
-  "match_score": 85.0,
+  "match_score": 95.0,
   "added_keywords": [
     "Junior Backend Engineer",
-    "CloudCore Systems",
-    "Remote (EU)",
-    "Spring Boot"
+    "REST APIs",
+    "Software Engineering",
+    "Spring Boot",
+    "Docker"
   ],
-  "removed_content": [
-    "Data Analysis Project \u2013 Urban Mobility Patterns",
-    "Web Application Project \u2013 Event Management System",
-    "Machine Learning Coursework Project",
-    "Research & Academic Activities",
-    "Soft Skills",
-    "Interests"
-  ]
+  "removed_content": []
 }

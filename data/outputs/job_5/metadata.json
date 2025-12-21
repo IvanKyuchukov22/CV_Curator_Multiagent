@@ -1,23 +1,14 @@
 {
-  "match_score": 75.0,
+  "match_score": 90.0,
   "added_keywords": [
-    "Degree in Computer Science",
-    "Strong analytical skills",
-    "Good communication abilities",
-    "Comfortable working with data and technical concepts",
-    "client projects",
-    "technology-driven transformation",
+    "technology consulting",
     "data analysis",
     "technical analysis",
-    "reports",
-    "presentations",
-    "stakeholders"
+    "report preparation",
+    "stakeholder communication",
+    "consulting",
+    "client-facing",
+    "business strategy"
   ],
-  "removed_content": [
-    "Software Development Intern",
-    "Student Assistant \u2013 Computer Science Department",
-    "Part-Time IT Support Assistant",
-    "Research & Academic Activities",
-    "Interests"
-  ]
+  "removed_content": []
 }
